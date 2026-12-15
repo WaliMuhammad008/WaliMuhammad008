@@ -1,4 +1,7 @@
 <h1 align="center">Hi 👋, I'm Wali Muhammad</h1>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=WaliMuhammad008&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 
 <h3 align="center">
 Full Stack Web Developer from Pakistan 🇵🇰
