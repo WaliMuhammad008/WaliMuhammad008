@@ -32,6 +32,61 @@
 <img src="https://skillicons.dev/icons?i=html,css,javascript,react,php,mysql,nodejs,mongodb,tailwind,bootstrap,git,github,vscode,figma,docker"/>
 
 </div>
+---
+
+## 🏆 Certifications
+
+- 🎓 **Microsoft Azure AI-900 – Azure AI Fundamentals**  
+  TEVTA | Batch-2
+
+- 🎓 **Full Stack Web Development (MERN Stack)**  
+  NAVTTC – National Vocational & Technical Training Commission
+
+---
+---
+
+## 🌱 Currently Learning
+
+- 🚀 Advanced JavaScript Concepts
+- ⚙️ Node.js & Express.js
+- 🔗 Backend Development
+- 🗄️ Database Optimization
+- ☁️ Cloud Technologies
+
+---
+---
+
+## 🚀 Featured Project
+
+### 🍔 QuickBite - Automated Restaurant Management System
+
+A Full Stack Restaurant Management System developed to automate restaurant operations including food ordering, kitchen workflow, billing, and delivery management.
+
+### ✨ Features
+
+- 🍽️ Customer Food Ordering
+- 👨‍🍳 Kitchen Dashboard
+- 💳 Cashier Management
+- 👨‍💼 Admin Dashboard
+- 🚴 Rider Management
+- 📦 Inventory Management
+- 🔐 Role-Based Access Control
+- ⚡ Real-Time Order Updates
+
+### 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- PHP
+- MySQL
+- REST APIs
+- Socket.IO
+- Vite
+
+🔗 **Repository:**  
+https://github.com/WaliMuhammad008/QuickBite
+
+---
 
 
 ## 🚀 Featured Project
