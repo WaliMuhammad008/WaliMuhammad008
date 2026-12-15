@@ -41,3 +41,50 @@ Full Stack Web Developer from Pakistan 🇵🇰
 <img src="https://skillicons.dev/icons?i=github" width="48"/>
 </a>
 </p>
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,php,nodejs,mysql,mongodb,tailwind,bootstrap,git,github,vscode,figma,docker" />
+
+</p>
+
+---
+
+# 🚀 Featured Project
+
+## 🍔 QuickBite - Restaurant Management System
+
+A modern Full Stack Restaurant Management System built using React.js, PHP, MySQL, REST APIs and Socket.IO.
+
+### ✨ Features
+
+- 👨‍🍳 Kitchen Dashboard
+- 💳 Cashier Module
+- 🚚 Rider Management
+- 👨‍💼 Admin Dashboard
+- 📦 Inventory Management
+- 🔐 JWT Authentication
+- 📱 Responsive Design
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=WaliMuhammad008&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WaliMuhammad008&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=WaliMuhammad008&theme=tokyonight&hide_border=true"/>
+
+</p>
