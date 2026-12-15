@@ -137,7 +137,7 @@ React.js • PHP • MySQL • REST API • Socket.IO • XAMPP
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/wali-muhammad">
+<a href="https://www.linkedin.com/in/walimuhammad008">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 
